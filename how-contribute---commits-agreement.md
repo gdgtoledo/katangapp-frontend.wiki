@@ -1,4 +1,4 @@
-Para los mensajes de commit tenemos una convención de emojis a parte del texto explicativo del commit que seguiría la siguiente convención y formato:
+Para los mensajes de commit tenemos una convención de emojis a parte del texto explicativo del commit, que seguiría la siguiente convención y formato:
 
 ```
 git commit -m "🌟 texto explicativo del commit"
