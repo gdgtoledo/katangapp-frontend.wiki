@@ -1,7 +1,7 @@
 Para los mensajes de commit tenemos una convención de emojis a parte del texto explicativo del commit, que seguiría la siguiente convención y formato:
 
 ```
-git commit -m "🌟 texto explicativo del commit"
+git commit -m "🌟 [issue] texto explicativo del commit"
 ```
 Os listamos el mapeo de emojis para los diferentes cambios en los commits
 
