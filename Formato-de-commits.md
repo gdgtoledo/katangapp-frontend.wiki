@@ -14,4 +14,10 @@ Os listamos el mapeo de emojis para los diferentes cambios en los commits
 7. Cambios de componente 🚗
 8. Cambios de container 🚚
 9. Cambios de servicios 🚀
-10. Cambios en reducers ✨
+10. Cambios en reducers ⚡️
+11. Cambios de estilos 💄
+12. Cambios de router 🔑
+
+13. Bug 💩
+14. To change at future 💡
+15. Create tag 📸
