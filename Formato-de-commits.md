@@ -17,7 +17,6 @@ Os listamos el mapeo de emojis para los diferentes cambios en los commits
 10. Cambios en reducers ⚡️
 11. Cambios de estilos 💄
 12. Cambios de router 🔑
-
 13. Bug 💩
-14. To change at future 💡
-15. Create tag 📸
+14. Contiene TODO's 💡
+15. Creación de tag 📸
